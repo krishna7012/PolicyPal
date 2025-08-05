@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Notifications - PolicyPal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(120deg, #23242a 0%, #1a1c22 100%);
+            color: #f3f3f3;
+            font-family: 'Inter', 'Montserrat', Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 60px auto 0 auto;
+            background: rgba(30,32,40,0.8);
+            border-radius: 18px;
+            box-shadow: 0 4px 32px #00e67622, 0 1.5px 8px #0002;
+            padding: 36px 28px 28px 28px;
+            backdrop-filter: blur(12px);
+        }
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.1rem;
+            font-weight: 700;
+            color: #00e676;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+        .policy-list {
+            margin-top: 24px;
+        }
+        .policy-item {
+            background: rgba(255,255,255,0.04);
+            border-radius: 12px;
+            padding: 22px 18px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 8px #00e67611;
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+        .policy-logo {
+            width: 48px; height: 48px;
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 2rem;
+        }
+        .policy-content {
+            flex: 1;
+        }
+        .policy-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #ffea00;
+            margin-bottom: 6px;
+        }
+        .policy-date {
+            font-size: 0.98rem;
+            color: #90a4ae;
+            margin-bottom: 8px;
+        }
+        .policy-desc {
+            font-size: 1.05rem;
+            color: #b0bec5;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 18px 4vw; }
+            .policy-item { flex-direction: column; align-items: stretch; }
+            .policy-logo { margin-bottom: 8px; }
+        }
+        
+        /* Navigation Styles */
+        nav {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 7vw 0 7vw;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.7rem;
+            letter-spacing: 1px;
+            color: #00e676;
+        }
+        .logo-icon {
+            width: 38px; height: 38px;
+            margin-right: 12px;
+            background: linear-gradient(135deg, #00e676 40%, #ffea00 100%);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 2px 12px #00e67633;
+        }
+        .logo-icon svg {
+            width: 24px; height: 24px;
+        }
+        .nav-links {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .nav-links a {
+            color: #f3f3f3;
+            text-decoration: none;
+            margin-left: 36px;
+            font-size: 1.08rem;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.2s;
+        }
+        .nav-links a:first-child {
+            margin-left: 0;
+        }
+        .nav-links a::after {
+            content: "";
+            display: block;
+            width: 0;
+            height: 2px;
+            background: #00e676;
+            transition: width 0.2s;
+            margin-top: 2px;
+        }
+        .nav-links a:hover {
+            color: #00e676;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        @media (max-width: 900px) {
+            nav { flex-direction: column; align-items: flex-start; padding: 18px 4vw 0 4vw; }
+            .nav-links { margin-top: 10px; }
+        }
+        @media (max-width: 700px) {
+            nav { flex-direction: column; align-items: flex-start; padding: 12px 2vw 0 2vw; }
+            .nav-links { flex-direction: column; align-items: flex-start; width: 100%; }
+            .nav-links a { margin: 10px 0 0 0; }
+            .nav-links a:first-child { margin-top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">
+                <!-- Abstract shield icon SVG -->
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 6V11C20 16 16.5 19.5 12 21C7.5 19.5 4 16 4 11V6L12 3Z" fill="#fff" fill-opacity="0.8"/>
+                    <path d="M12 3L20 6V11C20 16 16.5 19.5 12 21V3Z" fill="#00e676" fill-opacity="0.7"/>
+                </svg>
+            </div>
+            PolicyPal
+        </div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="policies.html">Notification</a>
+            <a href="track.html">Track</a>
+            <a href="">Dashboard</a>
+            <a href="">Checker
+            <a href="about.html">About Us</a>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>Notifications</h1>
+        <div class="policy-list">
+            <div class="policy-item">
+                <div class="policy-logo" style="background:#e50914;">N</div>
+                <div class="policy-content">
+                    <div class="policy-title">Netflix</div>
+                    <div class="policy-date">Updated: March 2024</div>
+                    <div class="policy-desc">Netflix has updated its password sharing policy, restricting account sharing outside a single household. New terms also clarify data usage for recommendations.</div>
+                </div>
+            </div>
+            <div class="policy-item">
+                <div class="policy-logo" style="background:#ff0000;">&#x25B6;</div>
+                <div class="policy-content">
+                    <div class="policy-title">YouTube</div>
+                    <div class="policy-date">Updated: February 2024</div>
+                    <div class="policy-desc">YouTube now requires explicit consent for personalized ads and has introduced new community guidelines for Shorts content.</div>
+                </div>
+            </div>
+            <div class="policy-item">
+                <div class="policy-logo" style="background:#4267B2;"><i class="fab fa-facebook-f"></i></div>
+                <div class="policy-content">
+                    <div class="policy-title">Facebook</div>
+                    <div class="policy-date">Updated: January 2024</div>
+                    <div class="policy-desc">Facebook has revised its privacy policy to provide more transparency on data collection and has added new controls for ad preferences.</div>
+                </div>
+            </div>
+            <div class="policy-item">
+                <div class="policy-logo" style="background:#e1306c;"><i class="fab fa-instagram"></i></div>
+                <div class="policy-content">
+                    <div class="policy-title">Instagram</div>
+                    <div class="policy-date">Updated: December 2023</div>
+                    <div class="policy-desc">Instagram updated its terms to clarify content ownership and has introduced new features for reporting and managing sensitive content.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
